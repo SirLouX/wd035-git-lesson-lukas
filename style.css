@@ -16,3 +16,7 @@ button {
   padding: 1rem 2rem;
   font-size: 3rem;
 }
+
+footer {
+  font-family: monospace;
+}
